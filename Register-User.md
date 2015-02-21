@@ -15,4 +15,4 @@ Display green success message if user is created successfully.
 *     Password (min 5 chars)
 *     Password again (must match above)
 
-### 2. User Login
+
