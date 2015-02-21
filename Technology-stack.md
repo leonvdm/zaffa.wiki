@@ -1,6 +1,6 @@
 Zaffa is a web based application that will allow users to view and upload industrial property via google maps.
 
--Java 1.7
+* -Java 1.7
 -Maven
 -Spring
   - MVC
