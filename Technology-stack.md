@@ -3,13 +3,13 @@ Zaffa is a web based application that will allow users to view and upload indust
 * Java 1.7
 * Maven
 * Spring
-*   - MVC
-*   - security
+   - MVC
+   - security
 * Apache tiles
 * Hibernate
 * HTML5
 * Javascript
-*   - jQuery
+  - jQuery
 * Bootstrap
 * Google Maps API
 
